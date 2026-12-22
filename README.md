@@ -57,5 +57,5 @@
 ---
 
 <div align="center">
-  <sub>Author: Yu Jilie (Peking University) · <a href="mailto:2601210535@pku.edu.cn">2601210535@pku.edu.cn</a> · <a href="https://github.com/guaibei">github.com/guaibei</a></sub>
+  <sub>Author: Yu Jilie (Peking University) · <a href="mailto:2601210535@stu.pku.edu.cn">2601210535@stu.pku.edu.cn</a> · <a href="https://github.com/guaibei">github.com/guaibei</a></sub>
 </div>
